@@ -1,5 +1,6 @@
 *{
-    
+   margin: 0; 
+   font-family: sans-serif;
 }
 .dd1{
    border-radius: 5px;
@@ -269,4 +270,36 @@ background-color: yellow;
 }
 .kl17,.kl18,.kl19,.kl20,.kl21,.kl22,.kl23,.kl24,.kl25,.kl26,.kl27,.kl28{
     background-color: yellow;
+}
+
+
+.dii{
+    display: grid;
+    grid-template-columns: 100px 100px 100px 100px 100px 100px 100px 100px 100px;
+    grid-template-rows: 100px 100px;
+}
+.l1{
+    grid-column: 1/6;
+    grid-row: 1/8;
+   width: 455px;
+   padding: 20px;
+   border-radius: 10px;
+   background-color: #733FC8;
+   color: white;
+   box-shadow: 0px 0px 40px rgb(202, 202, 202);
+}
+.latte{
+    display: flex;
+    align-items: start;
+    gap: 10px;
+    
+}
+.l2{
+    padding: 20px;
+    grid-column: 6/9;
+    grid-row: 1/8;
+    width: 180px;
+    border-radius: 10px;
+    color: white;
+    background-color: #49556B;
 }
